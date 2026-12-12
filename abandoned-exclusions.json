@@ -108,13 +108,7 @@
         "Each was checked at the version the consuming project pins, not at latest:",
         "zero dependencies, zero peerDependencies, zero optionalDependencies.",
         "",
-        "Reviewed 2026-10-03 for it-tools, where eleven abandonment flags were hiding the four that needed acting on; @vicons/material added on the same date from the same dashboard (0.13.0, frozen 2024-12-20, zero dependencies, supplies the icon components in every tool's index.ts).",
-        "",
-        "ulid added 2026-12-12 from the same dashboard: 3.0.2, frozen 2025-11-30, zero",
-        "dependencies, zero peerDependencies, zero optionalDependencies, not deprecated;",
-        "it backs the ULID generator tool and implements a frozen spec. mime-types, flagged",
-        "alongside it, is deliberately NOT here: it declares mime-db as a runtime dependency,",
-        "so it carries a tree that can age and must be owned, not silenced."
+        "Reviewed 2026-10-03 for it-tools, where eleven abandonment flags were hiding the four that needed acting on; @vicons/material added on the same date from the same dashboard (0.13.0, frozen 2024-12-20, zero dependencies, supplies the icon components in every tool's index.ts).."
       ],
       "matchDatasources": [
         "npm"
@@ -126,7 +120,6 @@
         "cron-validator",
         "json5",
         "jwt-decode",
-        "ulid",
         "vue-shadow-dom"
       ],
       "abandonmentThreshold": "50 years"
