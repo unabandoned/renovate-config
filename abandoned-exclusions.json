@@ -108,7 +108,6 @@
         "Each was checked at the version the consuming project pins, not at latest:",
         "zero dependencies, zero peerDependencies, zero optionalDependencies.",
         "",
-        "Reviewed 2026-10-03 for it-tools, where eleven abandonment flags were",
         "Reviewed 2026-10-03 for it-tools, where eleven abandonment flags were hiding the four that needed acting on; @vicons/material added on the same date from the same dashboard (0.13.0, frozen 2024-12-20, zero dependencies, supplies the icon components in every tool's index.ts)."
       ],
       "matchDatasources": [
