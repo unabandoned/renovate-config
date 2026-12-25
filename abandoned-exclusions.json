@@ -517,6 +517,47 @@
         "@rollup/plugin-node-resolve"
       ],
       "abandonmentThreshold": "50 years"
+    },
+    {
+      "description": [
+        "An inert leaf on bambuddy's dashboard. Same test as the rules above: zero",
+        "dependencies, zero peerDependencies, zero optionalDependencies.",
+        "",
+        "  occt-import-js  0.0.23, 2024-12-03  bambuddy (CAD file import)",
+        "",
+        "It ships a compiled WebAssembly build of Open CASCADE, which no dependency scanner can",
+        "see into. Hiding the age flag does not mean that library is current.",
+        "",
+        "Reviewed 2026-12-25."
+      ],
+      "matchDatasources": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "occt-import-js"
+      ],
+      "abandonmentThreshold": "50 years"
+    },
+    {
+      "description": [
+        "The same test applied to PyPI, for bambuddy. Every requirement a package declares counts,",
+        "except those behind an extra that the project does not install.",
+        "",
+        "  aiosqlite   0.22.1, 2025-12-23  no requirements outside its dev and docs extras",
+        "  defusedxml  0.7.1,  2021-03-08  no requirements",
+        "",
+        "A direct CVE in either is still surfaced by the vulnerabilityAlerts in default.json.",
+        "",
+        "Reviewed 2026-12-25."
+      ],
+      "matchDatasources": [
+        "pypi"
+      ],
+      "matchPackageNames": [
+        "aiosqlite",
+        "defusedxml"
+      ],
+      "abandonmentThreshold": "50 years"
     }
   ]
 }
