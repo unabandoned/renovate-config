@@ -558,6 +558,20 @@
         "defusedxml"
       ],
       "abandonmentThreshold": "50 years"
+    },
+    {
+      "description": "Suppress abandonment flags for five abandoned packages that declare no dependencies of any kind (runtime, peer or optional), checked on npm 2026-12-26: escape-html 1.0.3, ms 2.1.3, parseurl 1.3.3, mime-db 1.54.0 and loader-utils 3.3.1. They sit under @unabandoned/send, @unabandoned/serve-static, @unabandoned/debug, @unabandoned/mime-types and @unabandoned/file-loader. The abandoned packages beside them that do carry dependencies (http-errors, mime-types, debug) were forked instead of silenced.",
+      "matchDatasources": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "escape-html",
+        "loader-utils",
+        "mime-db",
+        "ms",
+        "parseurl"
+      ],
+      "abandonmentThreshold": "50 years"
     }
   ]
 }
